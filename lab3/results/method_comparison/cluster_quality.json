@@ -1,0 +1,56 @@
+{
+  "test_n": 128,
+  "train_n": 512,
+  "pca_variance_pct": [
+    71.98239677734445,
+    25.332092146179573
+  ],
+  "silhouette_space": "12 raw monthly revenues; test samples in their assigned groups",
+  "rmse_space": "12 raw monthly revenues; training centroids; thousands of RUB per month",
+  "methods": {
+    "direct": {
+      "silhouette": 0.025480324317785123,
+      "rmse_from_training_center": 81.15272219960616,
+      "group_sizes": [
+        28,
+        19,
+        14,
+        30,
+        37
+      ]
+    },
+    "raw": {
+      "silhouette": 0.0019900867222440704,
+      "rmse_from_training_center": 78.17975564214288,
+      "group_sizes": [
+        27,
+        21,
+        11,
+        34,
+        35
+      ]
+    },
+    "level_shape": {
+      "silhouette": 0.033741646437394954,
+      "rmse_from_training_center": 80.16387622171231,
+      "group_sizes": [
+        29,
+        18,
+        15,
+        31,
+        35
+      ]
+    },
+    "kmeans": {
+      "silhouette": 0.3408045545295225,
+      "rmse_from_training_center": 43.04454007701826,
+      "group_sizes": [
+        30,
+        27,
+        19,
+        33,
+        19
+      ]
+    }
+  }
+}

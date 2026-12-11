@@ -1,0 +1,13 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT (STRAFTER(STR(?run), "#") AS ?attempt)
+       (STRAFTER(STR(?status), "#") AS ?statusId)
+       (STRAFTER(STR(?field), "#") AS ?fieldId) ?value WHERE {
+ ?run a :AnalysisRun; :runStatus ?status; :analyzesTrack :ResearchDemoTrack .
+ OPTIONAL {
+   ?result a :CategoryResult; :producedBy ?run; :resultField ?field;
+           :categoryValue ?value .
+ }
+}
+ORDER BY ?attempt ?fieldId

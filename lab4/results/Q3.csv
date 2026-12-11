@@ -1,0 +1,4 @@
+﻿pair,first,second,track,verdict
+PairAB,Фрагмент A,Фрагмент B,Учебный трек 1,B
+PairBA,Фрагмент B,Фрагмент A,Учебный трек 1,A
+PairTie,Фрагмент A,Фрагмент B,Учебный трек 1,ничья

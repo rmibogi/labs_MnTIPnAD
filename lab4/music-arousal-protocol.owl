@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:mer="https://example.org/mer-lab4#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#MBR">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:label xml:lang="ru">Учебное измерение B R</rdfs:label>
+    <mer:measurementOf>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#ExcerptB">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+        <rdfs:label xml:lang="ru">Фрагмент B</rdfs:label>
+        <mer:partOf rdf:resource="https://example.org/mer-lab4#TrackDemo"/>
+        <mer:startSec rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">10</mer:startSec>
+        <mer:endSec rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">20</mer:endSec>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:measurementOf>
+    <mer:featureType>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#RMS">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureType"/>
+        <rdfs:label xml:lang="ru">Среднеквадратичный уровень сигнала</rdfs:label>
+        <mer:unit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dBFS</mer:unit>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:featureType>
+    <mer:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-13.6</mer:value>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#HumanB">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#ListenerAnnotation"/>
+    <rdfs:label xml:lang="ru">Условная оценка B</rdfs:label>
+    <mer:observes rdf:resource="https://example.org/mer-lab4#ExcerptB"/>
+    <mer:dimension>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#Arousal">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Dimension"/>
+        <rdfs:label xml:lang="ru">Воспринимаемая эмоциональная активация</rdfs:label>
+        <rdfs:comment>Числовая оценка; шкала [0,1] применяется только к демонстрационным записям.</rdfs:comment>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:dimension>
+    <mer:score rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.7</mer:score>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:onScale>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#Scale01">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Scale"/>
+        <rdfs:label xml:lang="ru">Шкала 0–1</rdfs:label>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+        <mer:scaleMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</mer:scaleMin>
+        <mer:scaleMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</mer:scaleMax>
+      </owl:NamedIndividual>
+    </mer:onScale>
+    <mer:underProtocol>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#IsolatedProtocol">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#NumericProtocol"/>
+        <rdfs:label xml:lang="ru">Числовая оценка отдельного фрагмента</rdfs:label>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+        <mer:assesses rdf:resource="https://example.org/mer-lab4#Arousal"/>
+      </owl:NamedIndividual>
+    </mer:underProtocol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#HumanA10">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#ListenerAnnotation"/>
+    <rdfs:label xml:lang="ru">Оценка A по шкале 0–10</rdfs:label>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:observes>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#ExcerptA">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+        <rdfs:label xml:lang="ru">Фрагмент A</rdfs:label>
+        <mer:partOf rdf:resource="https://example.org/mer-lab4#TrackDemo"/>
+        <mer:startSec rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</mer:startSec>
+        <mer:endSec rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">10</mer:endSec>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:observes>
+    <mer:dimension rdf:resource="https://example.org/mer-lab4#Arousal"/>
+    <mer:score rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</mer:score>
+    <mer:onScale>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#Scale010">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Scale"/>
+        <rdfs:label xml:lang="ru">Шкала 0–10</rdfs:label>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+        <mer:scaleMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</mer:scaleMin>
+        <mer:scaleMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</mer:scaleMax>
+      </owl:NamedIndividual>
+    </mer:onScale>
+    <mer:underProtocol rdf:resource="https://example.org/mer-lab4#IsolatedProtocol"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#HumanAContext">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#ListenerAnnotation"/>
+    <rdfs:label xml:lang="ru">Оценка A после прослушивания трека</rdfs:label>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:observes rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:dimension rdf:resource="https://example.org/mer-lab4#Arousal"/>
+    <mer:score rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.55</mer:score>
+    <mer:onScale rdf:resource="https://example.org/mer-lab4#Scale01"/>
+    <mer:underProtocol>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#ContextProtocol">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#NumericProtocol"/>
+        <rdfs:label xml:lang="ru">Оценка фрагмента в контексте всего трека</rdfs:label>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+        <mer:assesses rdf:resource="https://example.org/mer-lab4#Arousal"/>
+      </owl:NamedIndividual>
+    </mer:underProtocol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#PairBA">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:label xml:lang="ru">PairBA</rdfs:label>
+    <rdfs:comment>Иллюстративная запись отдельного суждения; не данные исследования.</rdfs:comment>
+    <mer:excerptA rdf:resource="https://example.org/mer-lab4#ExcerptB"/>
+    <mer:excerptB rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:verdict>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#VerdictA">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Verdict"/>
+        <rdfs:label xml:lang="ru">A</rdfs:label>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:verdict>
+    <mer:compares>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#Energy">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Dimension"/>
+        <rdfs:label xml:lang="ru">Сравнительная энергия фрагментов</rdfs:label>
+        <rdfs:comment>Категориальная оценка A/B/ничья, отдельный вопрос слушателю.</rdfs:comment>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:compares>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:pairProtocol>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#WholePairProtocol">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#PairProtocol"/>
+        <rdfs:label xml:lang="ru">Два фрагмента: A, B или ничья</rdfs:label>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+        <mer:assesses rdf:resource="https://example.org/mer-lab4#Energy"/>
+      </owl:NamedIndividual>
+    </mer:pairProtocol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#MBO">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:label xml:lang="ru">Учебное измерение B O</rdfs:label>
+    <mer:measurementOf rdf:resource="https://example.org/mer-lab4#ExcerptB"/>
+    <mer:featureType>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#OnsetRate">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureType"/>
+        <rdfs:label xml:lang="ru">Частота атак</rdfs:label>
+        <mer:unit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">событий/с</mer:unit>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:featureType>
+    <mer:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.8</mer:value>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:DatatypeProperty rdf:about="https://example.org/mer-lab4#startSec">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </owl:DatatypeProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#PredA">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#ModelPrediction"/>
+    <rdfs:label xml:lang="ru">Условный прогноз A</rdfs:label>
+    <mer:observes rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:dimension rdf:resource="https://example.org/mer-lab4#Arousal"/>
+    <mer:score rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.35</mer:score>
+    <mer:estimatedBy>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#ModelBaseline">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Model"/>
+        <rdfs:label xml:lang="ru">Учебная базовая модель</rdfs:label>
+        <rdfs:comment>Модель не обучалась; значения прогнозов заданы вручную для демонстрации структуры.</rdfs:comment>
+        <mer:requiresFeature rdf:resource="https://example.org/mer-lab4#RMS"/>
+        <mer:requiresFeature rdf:resource="https://example.org/mer-lab4#SpectralFlux"/>
+        <mer:requiresFeature rdf:resource="https://example.org/mer-lab4#OnsetRate"/>
+        <mer:target rdf:resource="https://example.org/mer-lab4#Arousal"/>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:estimatedBy>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:onScale rdf:resource="https://example.org/mer-lab4#Scale01"/>
+    <mer:underProtocol rdf:resource="https://example.org/mer-lab4#IsolatedProtocol"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#PredB">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#ModelPrediction"/>
+    <rdfs:label xml:lang="ru">Условный прогноз B</rdfs:label>
+    <mer:observes rdf:resource="https://example.org/mer-lab4#ExcerptB"/>
+    <mer:dimension rdf:resource="https://example.org/mer-lab4#Arousal"/>
+    <mer:score rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.64</mer:score>
+    <mer:estimatedBy rdf:resource="https://example.org/mer-lab4#ModelBaseline"/>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:onScale rdf:resource="https://example.org/mer-lab4#Scale01"/>
+    <mer:underProtocol rdf:resource="https://example.org/mer-lab4#IsolatedProtocol"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#DEAM">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#Dataset"/>
+    <rdfs:label xml:lang="ru">DEAM</rdfs:label>
+    <rdfs:comment>Использование активации как прокси для сравнительной энергии — рабочая гипотеза исследования, не свойство оригинальной шкалы. https://doi.org/10.1371/journal.pone.0173392</rdfs:comment>
+    <mer:proxySource rdf:resource="https://example.org/mer-lab4#Arousal"/>
+    <mer:proxyFor rdf:resource="https://example.org/mer-lab4#Energy"/>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#MAO">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:label xml:lang="ru">Учебное измерение A O</rdfs:label>
+    <mer:measurementOf rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:featureType rdf:resource="https://example.org/mer-lab4#OnsetRate"/>
+    <mer:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</mer:value>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#MAR">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:label xml:lang="ru">Учебное измерение A R</rdfs:label>
+    <mer:measurementOf rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:featureType rdf:resource="https://example.org/mer-lab4#RMS"/>
+    <mer:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">-18.25</mer:value>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/mer-lab4-protocol">
+    <rdfs:label xml:lang="ru">Музыкальная активация: шкалы и протоколы сравнения</rdfs:label>
+    <owl:versionInfo>2.0</owl:versionInfo>
+    <rdfs:comment xml:lang="ru">Синтетические примеры. Данные DEAM не импортированы; модель не обучалась.</rdfs:comment>
+  </owl:Ontology>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#requiresFeature">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Model"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#FeatureType"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/mer-lab4#unit">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#FeatureType"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#PairCross">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:label xml:lang="ru">PairCross</rdfs:label>
+    <rdfs:comment>Иллюстративная запись отдельного суждения; не данные исследования.</rdfs:comment>
+    <mer:excerptA rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:excerptB>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#ExcerptC">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+        <rdfs:label xml:lang="ru">Фрагмент C</rdfs:label>
+        <mer:partOf rdf:resource="https://example.org/mer-lab4#TrackOther"/>
+        <mer:startSec rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</mer:startSec>
+        <mer:endSec rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">10</mer:endSec>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:excerptB>
+    <mer:verdict>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#VerdictB">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Verdict"/>
+        <rdfs:label xml:lang="ru">B</rdfs:label>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:verdict>
+    <mer:compares rdf:resource="https://example.org/mer-lab4#Energy"/>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:pairProtocol rdf:resource="https://example.org/mer-lab4#WholePairProtocol"/>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#target">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Model"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Dimension"/>
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#MAS">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:label xml:lang="ru">Учебное измерение A S</rdfs:label>
+    <mer:measurementOf rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:featureType>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#SpectralFlux">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureType"/>
+        <rdfs:label xml:lang="ru">Спектральный поток</rdfs:label>
+        <mer:unit rdf:datatype="http://www.w3.org/2001/XMLSchema#string">безразмерный</mer:unit>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:featureType>
+    <mer:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.17</mer:value>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#proxySource">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Dataset"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Dimension"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#proxyFor">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Dataset"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Dimension"/>
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#PairTie">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:label xml:lang="ru">PairTie</rdfs:label>
+    <rdfs:comment>Иллюстративная запись отдельного суждения; не данные исследования.</rdfs:comment>
+    <mer:excerptA rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:excerptB rdf:resource="https://example.org/mer-lab4#ExcerptB"/>
+    <mer:verdict>
+      <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#VerdictTie">
+        <rdf:type rdf:resource="https://example.org/mer-lab4#Verdict"/>
+        <rdfs:label xml:lang="ru">ничья</rdfs:label>
+        <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+      </owl:NamedIndividual>
+    </mer:verdict>
+    <mer:compares rdf:resource="https://example.org/mer-lab4#Energy"/>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:pairProtocol rdf:resource="https://example.org/mer-lab4#WholePairProtocol"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#PairAB">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:label xml:lang="ru">PairAB</rdfs:label>
+    <rdfs:comment>Иллюстративная запись отдельного суждения; не данные исследования.</rdfs:comment>
+    <mer:excerptA rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:excerptB rdf:resource="https://example.org/mer-lab4#ExcerptB"/>
+    <mer:verdict rdf:resource="https://example.org/mer-lab4#VerdictB"/>
+    <mer:compares rdf:resource="https://example.org/mer-lab4#Energy"/>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:pairProtocol rdf:resource="https://example.org/mer-lab4#WholePairProtocol"/>
+  </owl:NamedIndividual>
+  <owl:DatatypeProperty rdf:about="https://example.org/mer-lab4#endSec">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+  </owl:DatatypeProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#MBS">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:label xml:lang="ru">Учебное измерение B S</rdfs:label>
+    <mer:measurementOf rdf:resource="https://example.org/mer-lab4#ExcerptB"/>
+    <mer:featureType rdf:resource="https://example.org/mer-lab4#SpectralFlux"/>
+    <mer:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.32</mer:value>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:DatatypeProperty rdf:about="https://example.org/mer-lab4#synthetic">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#HumanA">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#ListenerAnnotation"/>
+    <rdfs:label xml:lang="ru">Условная оценка A</rdfs:label>
+    <mer:observes rdf:resource="https://example.org/mer-lab4#ExcerptA"/>
+    <mer:dimension rdf:resource="https://example.org/mer-lab4#Arousal"/>
+    <mer:score rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.3</mer:score>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+    <mer:onScale rdf:resource="https://example.org/mer-lab4#Scale01"/>
+    <mer:underProtocol rdf:resource="https://example.org/mer-lab4#IsolatedProtocol"/>
+  </owl:NamedIndividual>
+  <owl:DatatypeProperty rdf:about="https://example.org/mer-lab4#value">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#featureType">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#FeatureType"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#excerptB">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/mer-lab4#Model">
+    <rdfs:label xml:lang="ru">Модель</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#dimension">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Observation"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Dimension"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/mer-lab4#ModelPrediction">
+    <rdfs:label xml:lang="ru">Оценка модели</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/mer-lab4#Observation"/>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="Na1c8131bc42b4befbb43c21ca81b8203">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#estimatedBy"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Model"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <owl:disjointWith rdf:resource="https://example.org/mer-lab4#ListenerAnnotation"/>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#pairProtocol">
+    <rdfs:label xml:lang="ru">протокол парного сравнения</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#PairProtocol"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/mer-lab4#scaleMax">
+    <rdfs:label xml:lang="ru">верхняя граница шкалы</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Scale"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#underProtocol">
+    <rdfs:label xml:lang="ru">относится к протоколу</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Observation"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#NumericProtocol"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/mer-lab4#Observation">
+    <rdfs:label xml:lang="ru">Наблюдение</rdfs:label>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="Ndab543781d824821810abfff73b47bc4">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#observes"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="Ne0b42f75af6449a99011f426408188f2">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#dimension"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Dimension"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="Nfa0eb0c006fd4528b671b5a113b70be4">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#onScale"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Scale"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N531e7d293a12405eabc34204f407681c">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#underProtocol"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#NumericProtocol"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N92d04a5fa64d42c7bdcfa7fdc3bb154f">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#score"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#TrackOther">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#Track"/>
+    <rdfs:label xml:lang="ru">Учебный трек 2</rdfs:label>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/mer-lab4#TrackDemo">
+    <rdf:type rdf:resource="https://example.org/mer-lab4#Track"/>
+    <rdfs:label xml:lang="ru">Учебный трек 1</rdfs:label>
+    <mer:synthetic rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</mer:synthetic>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#measurementOf">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#FeatureMeasurement"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#estimatedBy">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#ModelPrediction"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Model"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#onScale">
+    <rdfs:label xml:lang="ru">использует шкалу</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Observation"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Scale"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#excerptA">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/mer-lab4#PairComparison">
+    <rdfs:label xml:lang="ru">Парное сравнение</rdfs:label>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N358eb9b76dad4d53988d70b5516b3be5">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#excerptA"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="Ndf912658b3c649b8affeefa93a09fc6e">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#excerptB"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="Ncbf15f5cc25b4b4fa085657ddfb7595d">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#verdict"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Verdict"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N7cce441f1a0247f1ba22006347501a92">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#compares"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Dimension"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N1da1c59b6eef4d0d95a9c3af404a2025">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#pairProtocol"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#PairProtocol"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#PairProtocol">
+    <rdfs:label xml:lang="ru">Парный протокол</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/mer-lab4#ListeningProtocol"/>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#assesses">
+    <rdfs:label xml:lang="ru">оценивает величину</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#ListeningProtocol"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Dimension"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#partOf">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Track"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#observes">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Observation"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/mer-lab4#FeatureMeasurement">
+    <rdfs:label xml:lang="ru">Измерение признака</rdfs:label>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N6c0e6ca9ceb34cf88981c6b2d01aa4da">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#measurementOf"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Excerpt"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N9b3df96ecf524e1b82ca00ecbcf08545">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#featureType"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#FeatureType"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#Dataset">
+    <rdfs:label xml:lang="ru">Набор данных</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#ListenerAnnotation">
+    <rdfs:label xml:lang="ru">Оценка слушателя</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/mer-lab4#Observation"/>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#NumericProtocol">
+    <rdfs:label xml:lang="ru">Числовой протокол</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/mer-lab4#ListeningProtocol"/>
+    <owl:disjointWith rdf:resource="https://example.org/mer-lab4#PairProtocol"/>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#Verdict">
+    <rdfs:label xml:lang="ru">Вердикт</rdfs:label>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/mer-lab4#scaleMin">
+    <rdfs:label xml:lang="ru">нижняя граница шкалы</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Scale"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#verdict">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Verdict"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/mer-lab4#Scale">
+    <rdfs:label xml:lang="ru">Числовая шкала</rdfs:label>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N0120c41a7d394ec482151752756748df">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#scaleMin"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="Ncfe716ba5ac640f097aa2e4f36f98a7e">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#scaleMax"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/mer-lab4#score">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#Observation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/mer-lab4#compares">
+    <rdfs:domain rdf:resource="https://example.org/mer-lab4#PairComparison"/>
+    <rdfs:range rdf:resource="https://example.org/mer-lab4#Dimension"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/mer-lab4#Track">
+    <rdfs:label xml:lang="ru">Трек</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#ListeningProtocol">
+    <rdfs:label xml:lang="ru">Протокол оценивания</rdfs:label>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N2ccab5afb4974565b463aa8741b0f7d8">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#assesses"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Dimension"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#Excerpt">
+    <rdfs:label xml:lang="ru">Аудиофрагмент</rdfs:label>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="N28736491589b453b94758cf425547518">
+        <owl:onProperty rdf:resource="https://example.org/mer-lab4#partOf"/>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+        <owl:onClass rdf:resource="https://example.org/mer-lab4#Track"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#FeatureType">
+    <rdfs:label xml:lang="ru">Тип признака</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/mer-lab4#Dimension">
+    <rdfs:label xml:lang="ru">Целевая величина</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

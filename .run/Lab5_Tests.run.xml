@@ -1,0 +1,16 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration name="Lab 5 - Tests (depth 3)" type="PythonConfigurationType" factoryName="Python">
+    <module name="labs_MnTIPnAD" />
+    <option name="IS_MODULE_SDK" value="true" />
+    <option name="SDK_HOME" value="" />
+    <option name="INTERPRETER_OPTIONS" value="-B" />
+    <option name="PARENT_ENVS" value="true" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/lab5/v2_depth3" />
+    <option name="ADD_CONTENT_ROOTS" value="true" />
+    <option name="ADD_SOURCE_ROOTS" value="true" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lab5/v2_depth3/test_lab5.py" />
+    <option name="PARAMETERS" value="" />
+    <option name="MODULE_MODE" value="false" />
+    <method v="2" />
+  </configuration>
+</component>

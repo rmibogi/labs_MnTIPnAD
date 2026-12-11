@@ -1,0 +1,68 @@
+{
+  "role": "exploratory sensitivity check, separate from the primary fixed initial layout",
+  "openings": 80,
+  "opening_plies": 4,
+  "opening_seed": 710191,
+  "game_seed": 2790011,
+  "rules": "Uniformly sample each legal full turn for four plies; skip terminal or duplicate positions. Each snapshot starts a fresh repetition history and turn count.",
+  "agent_depth": 3,
+  "opponent_depth": 3,
+  "games_per_variant": 160,
+  "after_distinct_opening_trajectory": {
+    "white": 80,
+    "black": 80
+  },
+  "before_vs_after": {
+    "white": {
+      "before": {
+        "games": 80,
+        "wins": 0,
+        "draws": 0,
+        "losses": 80,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 80,
+        "wins": 50,
+        "draws": 24,
+        "losses": 6,
+        "win_pct": 62.5
+      },
+      "gain_pp": 62.5
+    },
+    "black": {
+      "before": {
+        "games": 80,
+        "wins": 0,
+        "draws": 0,
+        "losses": 80,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 80,
+        "wins": 29,
+        "draws": 31,
+        "losses": 20,
+        "win_pct": 36.25
+      },
+      "gain_pp": 36.25
+    },
+    "all": {
+      "before": {
+        "games": 160,
+        "wins": 0,
+        "draws": 0,
+        "losses": 160,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 160,
+        "wins": 79,
+        "draws": 55,
+        "losses": 26,
+        "win_pct": 49.375
+      },
+      "gain_pp": 49.375
+    }
+  }
+}

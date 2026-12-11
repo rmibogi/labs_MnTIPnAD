@@ -1,0 +1,4 @@
+﻿recordId,first,second,winner
+PairAB,ExcerptA,ExcerptB,ExcerptB
+PairBA,ExcerptB,ExcerptA,ExcerptB
+PairTie,ExcerptA,ExcerptB,ничья

@@ -1,0 +1,8 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?excerpt ?human ?predicted (ABS(?human - ?predicted) AS ?gap) WHERE {
+ ?h a :ListenerAnnotation; :observes ?e; :dimension :Arousal; :score ?human .
+ ?p a :ModelPrediction; :observes ?e; :dimension :Arousal; :score ?predicted; :estimatedBy :ModelBaseline .
+ ?e rdfs:label ?excerpt .
+}
+ORDER BY ?excerpt

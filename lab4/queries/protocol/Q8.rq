@@ -1,0 +1,23 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT (STRAFTER(STR(?item), "#") AS ?record) ?problem WHERE {
+ { ?item a :Excerpt; :startSec ?start; :endSec ?end .
+   FILTER (?start >= ?end)
+   BIND ("неверный интервал" AS ?problem) }
+ UNION
+ { VALUES ?type { :ListenerAnnotation :ModelPrediction }
+   ?item a ?type .
+   FILTER NOT EXISTS { ?item :score ?score }
+   BIND ("нет оценки" AS ?problem) }
+ UNION
+ { VALUES ?type { :ListenerAnnotation :ModelPrediction }
+   ?item a ?type; :onScale ?scale; :score ?value .
+   ?scale :scaleMin ?lo; :scaleMax ?hi .
+   FILTER (?value < ?lo || ?value > ?hi)
+   BIND ("оценка вне шкалы" AS ?problem) }
+ UNION
+ { ?item a :PairComparison; :excerptA ?part; :excerptB ?part .
+   BIND ("фрагмент сравнивается сам с собой" AS ?problem) }
+}
+ORDER BY ?record ?problem

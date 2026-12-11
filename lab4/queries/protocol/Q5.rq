@@ -1,0 +1,14 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?excerpt ?human ?predicted (ABS(?human - ?predicted) AS ?gap) WHERE {
+ ?h a :ListenerAnnotation; :observes ?e; :dimension ?d; :onScale ?s;
+    :underProtocol ?p; :score ?human .
+ ?m a :ModelPrediction; :observes ?e; :dimension ?d; :onScale ?s;
+    :underProtocol ?p; :score ?predicted .
+ ?p :assesses ?d .
+ ?s :scaleMin ?lo; :scaleMax ?hi .
+ ?e rdfs:label ?excerpt .
+ FILTER (?human >= ?lo && ?human <= ?hi && ?predicted >= ?lo && ?predicted <= ?hi)
+}
+ORDER BY ?excerpt

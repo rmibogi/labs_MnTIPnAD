@@ -1,0 +1,6 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?dataset ?proxy ?target WHERE {
+ ?d a :Dataset; rdfs:label ?dataset; :proxySource/rdfs:label ?proxy; :proxyFor/rdfs:label ?target .
+}
+ORDER BY ?dataset

@@ -1,0 +1,145 @@
+{
+  "alpha": 0.035,
+  "gamma": 0.97,
+  "lambda": 0.65,
+  "epsilon_start": 0.55,
+  "epsilon_end": 0.1,
+  "training_seed": 51313,
+  "test_seed": 1700003,
+  "max_plies": 80,
+  "training_episodes": 1000,
+  "test_per_color": 160,
+  "before_vs_after": {
+    "white": {
+      "before": {
+        "games": 160,
+        "wins": 0,
+        "draws": 0,
+        "losses": 160,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 160,
+        "wins": 114,
+        "draws": 39,
+        "losses": 7,
+        "win_pct": 71.25
+      },
+      "gain_pp": 71.25
+    },
+    "black": {
+      "before": {
+        "games": 160,
+        "wins": 0,
+        "draws": 0,
+        "losses": 160,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 160,
+        "wins": 160,
+        "draws": 0,
+        "losses": 0,
+        "win_pct": 100.0
+      },
+      "gain_pp": 100.0
+    },
+    "all": {
+      "before": {
+        "games": 320,
+        "wins": 0,
+        "draws": 0,
+        "losses": 320,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 320,
+        "wins": 274,
+        "draws": 39,
+        "losses": 7,
+        "win_pct": 85.625
+      },
+      "gain_pp": 85.625
+    }
+  },
+  "gain_paired_bootstrap_95pp": [
+    81.875,
+    89.0625
+  ],
+  "end_counts": {
+    "before": {
+      "elimination": 320
+    },
+    "after": {
+      "elimination": 281,
+      "repetition": 37,
+      "turn_limit": 2
+    }
+  },
+  "sample": {
+    "bot_color": "white",
+    "seed": 1700003,
+    "end": "elimination",
+    "plies": 31,
+    "first_move": "f2–e3A",
+    "result": 1
+  },
+  "features": [
+    "смещение",
+    "разность фишек / 22",
+    "относительный перевес",
+    "сильные пункты / 22",
+    "центр / 15",
+    "края / 24",
+    "свободные соседние пункты / 45"
+  ],
+  "weights": [
+    -0.2693510973595081,
+    0.09372907228345219,
+    0.8426039033561061,
+    -0.15395236114329794,
+    0.25170262889360845,
+    -0.23433015066393068,
+    0.6647474033786525
+  ],
+  "opening_choices": [
+    {
+      "move": "d2–e3A",
+      "removed": 2,
+      "afterstate_value": -0.2424576919410179,
+      "search_value": -0.23106904232179445,
+      "selected_after_reply_search": false
+    },
+    {
+      "move": "e2–e3A",
+      "removed": 2,
+      "afterstate_value": -0.2276855274214923,
+      "search_value": -0.20824635522863028,
+      "selected_after_reply_search": false
+    },
+    {
+      "move": "f2–e3A",
+      "removed": 2,
+      "afterstate_value": -0.2424576919410179,
+      "search_value": -0.17314352513188222,
+      "selected_after_reply_search": true
+    },
+    {
+      "move": "d3–e3A",
+      "removed": 1,
+      "afterstate_value": -0.23571290470790357,
+      "search_value": -0.19849067226369357,
+      "selected_after_reply_search": false
+    },
+    {
+      "move": "d3–e3W",
+      "removed": 1,
+      "afterstate_value": -0.2427107393053262,
+      "search_value": -0.21221267358725693,
+      "selected_after_reply_search": false
+    }
+  ],
+  "test_agent_search_plies": 3,
+  "opponent_search_plies": 3,
+  "evaluation_seed_pairing": "Same role and seed before/after and across depths 2 and 3; disjoint from pilot 880001 and training"
+}

@@ -1,0 +1,8 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?pair ?first ?second ?track ?verdict WHERE {
+ ?p a :PairComparison; rdfs:label ?pair; :excerptA ?a; :excerptB ?b; :verdict/rdfs:label ?verdict; :compares :Energy .
+ ?a :partOf ?t; rdfs:label ?first . ?b :partOf ?t; rdfs:label ?second .
+ ?t rdfs:label ?track . FILTER (?a != ?b)
+}
+ORDER BY ?pair

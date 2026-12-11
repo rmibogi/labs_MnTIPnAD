@@ -1,0 +1,129 @@
+{
+  "alpha": 0.035,
+  "gamma": 0.97,
+  "lambda": 0.65,
+  "epsilon_start": 0.55,
+  "epsilon_end": 0.1,
+  "training_seed": 51313,
+  "test_seed": 880001,
+  "max_plies": 80,
+  "training_episodes": 1000,
+  "test_per_color": 160,
+  "before_vs_after": {
+    "white": {
+      "before": {
+        "games": 160,
+        "wins": 0,
+        "draws": 0,
+        "losses": 160,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 160,
+        "wins": 0,
+        "draws": 0,
+        "losses": 160,
+        "win_pct": 0.0
+      },
+      "gain_pp": 0.0
+    },
+    "black": {
+      "before": {
+        "games": 160,
+        "wins": 0,
+        "draws": 0,
+        "losses": 160,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 160,
+        "wins": 0,
+        "draws": 0,
+        "losses": 160,
+        "win_pct": 0.0
+      },
+      "gain_pp": 0.0
+    },
+    "all": {
+      "before": {
+        "games": 320,
+        "wins": 0,
+        "draws": 0,
+        "losses": 320,
+        "win_pct": 0.0
+      },
+      "after": {
+        "games": 320,
+        "wins": 0,
+        "draws": 0,
+        "losses": 320,
+        "win_pct": 0.0
+      },
+      "gain_pp": 0.0
+    }
+  },
+  "gain_paired_bootstrap_95pp": [
+    0.0,
+    0.0
+  ],
+  "end_counts": {
+    "before": {
+      "elimination": 320
+    },
+    "after": {
+      "elimination": 320
+    }
+  },
+  "sample": {
+    "bot_color": "white",
+    "seed": 880001,
+    "end": "elimination",
+    "plies": 24,
+    "first_move": "e2–e3A"
+  },
+  "features": [
+    "смещение",
+    "разность фишек / 22",
+    "относительный перевес",
+    "сильные пункты / 22",
+    "центр / 15",
+    "края / 24",
+    "свободные соседние пункты / 45"
+  ],
+  "weights": [
+    -0.2693510973595081,
+    0.09372907228345219,
+    0.8426039033561061,
+    -0.15395236114329794,
+    0.25170262889360845,
+    -0.23433015066393068,
+    0.6647474033786525
+  ],
+  "opening_choices": [
+    {
+      "move": "d2–e3A",
+      "removed": 2,
+      "afterstate_value": -0.2424576919410179
+    },
+    {
+      "move": "e2–e3A",
+      "removed": 2,
+      "afterstate_value": -0.2276855274214923
+    },
+    {
+      "move": "f2–e3A",
+      "removed": 2,
+      "afterstate_value": -0.2424576919410179
+    },
+    {
+      "move": "d3–e3A",
+      "removed": 1,
+      "afterstate_value": -0.23571290470790357
+    },
+    {
+      "move": "d3–e3W",
+      "removed": 1,
+      "afterstate_value": -0.2427107393053262
+    }
+  ]
+}

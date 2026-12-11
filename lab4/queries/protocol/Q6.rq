@@ -1,0 +1,14 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT (STRAFTER(STR(?h), "#") AS ?rating)
+       (STRAFTER(STR(?m), "#") AS ?prediction) ?sameScale ?sameProtocol WHERE {
+ ?h a :ListenerAnnotation; :observes ?e; :dimension ?d;
+    :onScale ?hs; :underProtocol ?hp .
+ ?m a :ModelPrediction; :observes ?e; :dimension ?d;
+    :onScale ?ms; :underProtocol ?mp .
+ BIND (?hs = ?ms AS ?sameScale)
+ BIND (?hp = ?mp AS ?sameProtocol)
+ FILTER (!?sameScale || !?sameProtocol)
+}
+ORDER BY ?rating

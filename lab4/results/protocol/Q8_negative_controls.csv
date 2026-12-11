@@ -1,0 +1,5 @@
+﻿record,problem
+BadInterval,неверный интервал
+NoScore,нет оценки
+OutOfScale,оценка вне шкалы
+SameExcerpt,фрагмент сравнивается сам с собой

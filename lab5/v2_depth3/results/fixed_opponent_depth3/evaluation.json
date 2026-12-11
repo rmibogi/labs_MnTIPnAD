@@ -1,0 +1,79 @@
+{
+  "agent_depths": [
+    2,
+    3
+  ],
+  "fixed_opponent_depth": 3,
+  "openings": 80,
+  "opening_plies": 4,
+  "opening_seed": 710191,
+  "game_seed": 2790011,
+  "model_sha256": "acd18ebc94836cc4be26e62d82f584934b32352b6e5b0aa098be23a0eef94b4a",
+  "protocol": "Same frozen model, opening, bot color and seeds; game caches may warm between games.",
+  "results_by_color": {
+    "white": {
+      "d2": {
+        "games": 80,
+        "wins": 13,
+        "draws": 41,
+        "losses": 26,
+        "win_pct": 16.25
+      },
+      "d3": {
+        "games": 80,
+        "wins": 50,
+        "draws": 24,
+        "losses": 6,
+        "win_pct": 62.5
+      },
+      "depth_gain_pp": 46.25
+    },
+    "black": {
+      "d2": {
+        "games": 80,
+        "wins": 9,
+        "draws": 34,
+        "losses": 37,
+        "win_pct": 11.25
+      },
+      "d3": {
+        "games": 80,
+        "wins": 29,
+        "draws": 31,
+        "losses": 20,
+        "win_pct": 36.25
+      },
+      "depth_gain_pp": 25.0
+    },
+    "all": {
+      "d2": {
+        "games": 160,
+        "wins": 22,
+        "draws": 75,
+        "losses": 63,
+        "win_pct": 13.75
+      },
+      "d3": {
+        "games": 160,
+        "wins": 79,
+        "draws": 55,
+        "losses": 26,
+        "win_pct": 49.375
+      },
+      "depth_gain_pp": 35.625
+    }
+  },
+  "paired_win_indicator": {
+    "improved": 67,
+    "worsened": 10
+  },
+  "timing_protocol": "First agent choice on identical board for both depths; cold engine caches per measurement; alternating order; RNG construction and cache clearing excluded; each paired board counted once per opening and agent color.",
+  "timed_boards_per_depth": 160,
+  "median_choice_ms": {
+    "d2": 1.39935,
+    "d3": 6.59895
+  },
+  "python": "3.12.10",
+  "system": "Windows",
+  "arch": "AMD64"
+}

@@ -1,0 +1,9 @@
+﻿attempt,statusId,fieldId,value
+RunCategory,StatusSuccess,ActivityField,активное звучание
+RunFailed,StatusError,,
+RunInsufficient,StatusInsufficient,,
+RunMatch,StatusSuccess,,
+RunNewVersion,StatusSuccess,,
+RunShift,StatusSuccess,,
+RunText,StatusSuccess,GenreField,рок
+RunUnknown,StatusSuccess,,

@@ -1,0 +1,9 @@
+﻿attempt,reason,human,predicted,gap
+RunCategory,нет числового прогноза,0.70,,
+RunFailed,запуск не завершился успешно,0.70,,
+RunInsufficient,запуск не завершился успешно,0.70,,
+RunMatch,сопоставимо,0.70,0.64,0.06
+RunNewVersion,другая версия записи,0.70,,
+RunShift,другой интервал,0.70,,
+RunText,вход: метаданные,0.70,,
+RunUnknown,аудиовход не зафиксирован,0.70,,

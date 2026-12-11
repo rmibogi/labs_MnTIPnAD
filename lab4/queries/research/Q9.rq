@@ -1,0 +1,37 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT (STRAFTER(STR(?run), "#") AS ?attempt)
+       ?reason ?human ?predicted ?gap WHERE {
+ :DemoListener a :ListenerAnnotation; :observes ?reference; :dimension ?d;
+   :onScale ?scale; :underProtocol ?protocol; :score ?human .
+ ?reference :partOf ?track; :inAudioVersion ?wantedVersion;
+   :startSec ?wantedStart; :endSec ?wantedEnd .
+ ?protocol :assesses ?d .
+ ?scale :scaleMin ?lo; :scaleMax ?hi .
+ ?run a :AnalysisRun; :analyzesTrack ?track; :runStatus ?status .
+ OPTIONAL { ?run :usesMetadata ?metadata . }
+ OPTIONAL {
+   ?run :usesExcerpt ?e .
+   OPTIONAL { ?e :inAudioVersion ?version; :startSec ?start; :endSec ?end . }
+ }
+ OPTIONAL {
+   ?num a :RecordedPrediction; :producedBy ?run;
+     :observes ?observed; :dimension ?md; :onScale ?ms;
+     :underProtocol ?mp; :score ?value .
+ }
+ BIND (IF(?status != :StatusSuccess, "запуск не завершился успешно",
+       IF(BOUND(?metadata), "вход: метаданные",
+       IF(!BOUND(?version), "аудиовход не зафиксирован",
+       IF(?version != ?wantedVersion, "другая версия записи",
+       IF(?start != ?wantedStart || ?end != ?wantedEnd, "другой интервал",
+       IF(!BOUND(?value), "нет числового прогноза",
+       IF(?observed != ?e, "прогноз не привязан к входному фрагменту",
+       IF(?md != ?d || ?ms != ?scale || ?mp != ?protocol,
+          "другая величина, шкала или протокол",
+       IF(?value < ?lo || ?value > ?hi || ?human < ?lo || ?human > ?hi,
+          "оценка вне шкалы", "сопоставимо"))))))))) AS ?reason)
+ BIND (IF(?reason = "сопоставимо", ?value, ?notApplicable) AS ?predicted)
+ BIND (ABS(?human - ?predicted) AS ?gap)
+}
+ORDER BY ?attempt

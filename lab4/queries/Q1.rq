@@ -1,0 +1,7 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?model ?feature ?unit WHERE {
+ ?m a :Model; rdfs:label ?model; :requiresFeature ?f .
+ ?f rdfs:label ?feature; :unit ?unit .
+}
+ORDER BY ?model ?feature

@@ -1,0 +1,14 @@
+PREFIX : <https://example.org/mer-lab4#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT (STRAFTER(STR(?record), "#") AS ?recordId)
+       (STRAFTER(STR(?a), "#") AS ?first) (STRAFTER(STR(?b), "#") AS ?second)
+       ?winner WHERE {
+ ?record a :PairComparison; :pairProtocol :WholePairProtocol; :excerptA ?a;
+         :excerptB ?b; :verdict ?v; :compares :Energy .
+ ?a :partOf ?track . ?b :partOf ?track .
+ FILTER (?a != ?b && ?v IN (:VerdictA,:VerdictB,:VerdictTie))
+ BIND (IF(?v = :VerdictTie, "ничья",
+       STRAFTER(STR(IF(?v = :VerdictA, ?a, ?b)), "#")) AS ?winner)
+}
+ORDER BY ?recordId
